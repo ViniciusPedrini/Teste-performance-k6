@@ -1,0 +1,21 @@
+### Login e carrinho (preparação)
+
+### 1) EM REPOUSO (1 request isolada)
+GET /products                                200  tempo_total=0.053844s
+GET /search/products                         200  tempo_total=0.057155s
+GET /orders                                  200  tempo_total=0.054260s
+POST /orders                                 201  tempo_total=0.054252s
+
+### 2) SOB CARGA (~150+ req/s de fundo em GET /status)
+GET /products (#1)                           200  tempo_total=2.501330s
+GET /search/products (#1)                    200  tempo_total=2.001563s
+GET /orders (#1)                             503  tempo_total=0.050778s
+POST /orders (#1)                            {"error":"Falha temporária ao processar a solicitação"}  -> 503 tempo_total=0.051542s
+GET /products (#2)                           200  tempo_total=2.502546s
+GET /search/products (#2)                    200  tempo_total=2.002215s
+GET /orders (#2)                             200  tempo_total=0.052026s
+POST /orders (#2)                            {"error":"Falha temporária ao processar a solicitação"}  -> 503 tempo_total=0.050968s
+GET /products (#3)                           200  tempo_total=2.501254s
+GET /search/products (#3)                    200  tempo_total=2.002143s
+GET /orders (#3)                             503  tempo_total=0.050974s
+POST /orders (#3)                            {"error":"Falha temporária ao processar a solicitação"}  -> 503 tempo_total=0.051228s

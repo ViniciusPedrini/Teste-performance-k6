@@ -1,0 +1,242 @@
+[
+  {
+    "category": "Electronics",
+    "term": "Notebook",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Computers",
+    "term": "Keyboard",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Smartphones",
+    "term": "Cadeira",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Gaming",
+    "term": "Running",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Books",
+    "term": "Headphone",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Home",
+    "term": "Livro",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Sports",
+    "term": "Smart TV",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Audio",
+    "term": "Smartphone",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Kitchen",
+    "term": "Monitor",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Fashion",
+    "term": "Camera",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Electronics",
+    "term": "Notebook",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Computers",
+    "term": "Keyboard",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Smartphones",
+    "term": "Cadeira",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Gaming",
+    "term": "Running",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Books",
+    "term": "Headphone",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Home",
+    "term": "Livro",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Sports",
+    "term": "Smart TV",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Audio",
+    "term": "Smartphone",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Kitchen",
+    "term": "Monitor",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Fashion",
+    "term": "Camera",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Electronics",
+    "term": "Notebook",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Computers",
+    "term": "Keyboard",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Smartphones",
+    "term": "Cadeira",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Gaming",
+    "term": "Running",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Books",
+    "term": "Headphone",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Home",
+    "term": "Livro",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Sports",
+    "term": "Smart TV",
+    "minPrice": 500,
+    "maxPrice": 5000,
+    "page": 3,
+    "limit": 25
+  },
+  {
+    "category": "Audio",
+    "term": "Smartphone",
+    "minPrice": 1000,
+    "maxPrice": 6000,
+    "page": 1,
+    "limit": 10
+  },
+  {
+    "category": "Kitchen",
+    "term": "Monitor",
+    "minPrice": 0,
+    "maxPrice": 2000,
+    "page": 2,
+    "limit": 20
+  },
+  {
+    "category": "Fashion",
+    "term": "Camera",
+    "minPrice": 100,
+    "maxPrice": 3000,
+    "page": 3,
+    "limit": 25
+  }
+]
